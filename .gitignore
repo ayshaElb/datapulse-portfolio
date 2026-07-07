@@ -1,0 +1,38 @@
+# Environment — never commit real credentials
+.env
+
+# Raw event files (can be large + contain fake PII before ETL)
+02_collector/raw_events/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# GCP credentials (never commit)
+*.json
+!01_simulator/products.json
+
+# Dashboard screenshots placeholder (add real ones manually)
+05_dashboard/screenshots/*
+!05_dashboard/screenshots/.gitkeep

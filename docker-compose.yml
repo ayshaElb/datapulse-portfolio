@@ -1,0 +1,60 @@
+# ============================================================
+# datapulse-portfolio / docker-compose.yml
+# ============================================================
+# Spins up:
+#   - PostgreSQL 16 (data warehouse)
+#   - pgAdmin 4     (SQL explorer — http://localhost:5050)
+#
+# Usage:
+#   docker compose up -d
+#   docker compose down          # stop
+#   docker compose down -v       # stop + delete volumes
+# ============================================================
+
+services:
+
+  # ----------------------------------------------------------
+  # PostgreSQL 16 — main data warehouse
+  # ----------------------------------------------------------
+  postgres:
+    image: postgres:16-alpine
+    container_name: datapulse_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       ${POSTGRES_DB:-datapulse}
+      POSTGRES_USER:     ${POSTGRES_USER:-datapulse_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme_in_production}
+    ports:
+      - "5432:5432"
+    volumes:
+      # Persist data between container restarts
+      - postgres_data:/var/lib/postgresql/data
+      # Auto-run schema on first start
+      - ./04_warehouse/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-datapulse_user} -d ${POSTGRES_DB:-datapulse}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ----------------------------------------------------------
+  # pgAdmin 4 — SQL browser UI
+  # ----------------------------------------------------------
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: datapulse_pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL:    ${PGADMIN_EMAIL:-admin@datapulse.local}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin}
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  pgadmin_data:

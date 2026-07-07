@@ -1,0 +1,19 @@
+{
+  "products": [
+    { "id": "SKU-001", "name": "Wireless Noise-Cancelling Headphones", "category": "Electronics", "price": 129.99, "brand": "SoundPro" },
+    { "id": "SKU-002", "name": "Ergonomic Office Chair", "category": "Furniture", "price": 349.00, "brand": "ComfortDesk" },
+    { "id": "SKU-003", "name": "Stainless Steel Water Bottle 1L", "category": "Sport & Outdoor", "price": 24.90, "brand": "HydroFlow" },
+    { "id": "SKU-004", "name": "Mechanical Keyboard TKL", "category": "Electronics", "price": 89.99, "brand": "TypeForce" },
+    { "id": "SKU-005", "name": "Yoga Mat Premium 6mm", "category": "Sport & Outdoor", "price": 39.90, "brand": "ZenFlex" },
+    { "id": "SKU-006", "name": "Laptop Stand Adjustable Aluminium", "category": "Accessories", "price": 55.00, "brand": "DeskRise" },
+    { "id": "SKU-007", "name": "Scented Soy Candle Set x3", "category": "Home & Lifestyle", "price": 34.50, "brand": "AromaLux" },
+    { "id": "SKU-008", "name": "Running Shoes Ultra Boost V2", "category": "Sport & Outdoor", "price": 119.00, "brand": "SwiftRun" },
+    { "id": "SKU-009", "name": "Ceramic Coffee Mug 350ml", "category": "Home & Lifestyle", "price": 18.90, "brand": "MorningRoast" },
+    { "id": "SKU-010", "name": "USB-C Hub 7-in-1", "category": "Electronics", "price": 49.99, "brand": "ConnectPro" },
+    { "id": "SKU-011", "name": "Linen Throw Blanket", "category": "Home & Lifestyle", "price": 64.00, "brand": "CasaNaturel" },
+    { "id": "SKU-012", "name": "Smart LED Desk Lamp", "category": "Electronics", "price": 42.00, "brand": "BrightSpace" },
+    { "id": "SKU-013", "name": "Bamboo Cutting Board Set x2", "category": "Kitchen", "price": 29.90, "brand": "GreenChef" },
+    { "id": "SKU-014", "name": "Resistance Bands Set (5 levels)", "category": "Sport & Outdoor", "price": 22.50, "brand": "ZenFlex" },
+    { "id": "SKU-015", "name": "Minimalist Leather Wallet", "category": "Fashion", "price": 45.00, "brand": "SlimCarry" }
+  ]
+}
