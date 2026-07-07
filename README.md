@@ -95,6 +95,15 @@ from source-level event capture to a live BI dashboard.
 
 ---
 
+## Dashboard Preview
+
+![Data-Driven System Dashboard](05_dashboard/screenshots/dashboard_preview.png)
+
+> *4-page Looker Studio dashboard connected to the PostgreSQL warehouse via Supabase.*
+> *Charts: Conversion funnel · Revenue by source · Top products ABC · Device & Geo breakdown.*
+
+---
+
 ## Skills Demonstrated
 
 ### Tracking & Web Analytics

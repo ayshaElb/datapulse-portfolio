@@ -33,6 +33,5 @@ Thumbs.db
 *.json
 !01_simulator/products.json
 
-# Dashboard screenshots placeholder (add real ones manually)
-05_dashboard/screenshots/*
-!05_dashboard/screenshots/.gitkeep
+# Dashboard screenshots — commit real ones, ignore placeholder only
+05_dashboard/screenshots/.gitkeep
